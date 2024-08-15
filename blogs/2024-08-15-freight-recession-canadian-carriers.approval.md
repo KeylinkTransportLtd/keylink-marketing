@@ -1,0 +1,19 @@
+---
+created: "2024-08-15"
+updated: "2024-08-31"
+record_type: "Article approval"
+approver: "Sanjeev Sharma"
+slug: "freight-recession-canadian-carriers"
+---
+
+# Approval, 2024-08-15
+
+Accuracy 5. Tone 4. Numbers all check out
+
+Keep the summary as it stands: the number in the first sentence is what makes a shipper click. If a source moves, the article comes back to draft until it is re-checked.
+
+Signed S.S.
+
+## Changes
+
+- 2024-08-31 Added a line on the rate example.
