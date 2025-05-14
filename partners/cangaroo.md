@@ -1,6 +1,6 @@
 ---
 created: "2025-04-02"
-updated: "2025-05-02"
+updated: "2025-05-14"
 record_type: "Carrier record"
 carrier: "Cangaroo Cartage Inc."
 ---
@@ -40,3 +40,4 @@ Live tracking sits in the ERP the same as our own truck. Not a courtesy, a condi
 
 - 2025-04-22 Partner ran a produce customer on his own and sent his own PAL to the dock. It reached the office before our invoice did. Rule now on the partner file
 - 2025-05-02 Second truck agreed when the nursery orders start, same rate
+- 2025-05-14 Insurance certificate back for the year. Diesel up, rate unchanged to the end of the quarter
