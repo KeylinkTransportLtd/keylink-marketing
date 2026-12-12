@@ -13,6 +13,10 @@ The company's marketing and website records. Brand, copy, print, search and the 
 
 Folders are added as the work needs them, not up front.
 
+## Why there is 2024 material in a folder opened in 2025
+
+This folder only exists from March 2025. Before that the brand work sat in email, a shared drive and Sam's filing cabinet. When we started keeping it in git the older files were copied in as they were and nothing was redated, so a file carries the date it was written and the commit carries the day it was filed. The 2024 records are thin in places because of it.
+
 ## People
 
 | Role | Holder |
