@@ -34,6 +34,6 @@ Folder got made in Mar 2025. The 2024 stuff was already on the drive before that
 
 ## Where this leads
 
-Added in December 2026, after the fact. The .com site was replaced on 21 July 2025 by keylinktransport.ca on Squarespace. That record is KeylinkTransportLtd/keylinktransport.ca, which in turn hands to ShazzLazz/keylink-website (from 25 March 2026) and KeylinkTransportLtd/keylink-website (from 12 October 2026).
+Added in December 2026, after the fact. The .com site was replaced on 21 July 2025 by keylinktransport.ca on Squarespace. That record is KeylinkTransportLtd/squarespace-archive, which in turn hands to ShazzLazz/keylink-website (from 25 March 2026) and KeylinkTransportLtd/keylink-website (from 12 October 2026).
 
 Nothing above this section was rewritten to suit it.
